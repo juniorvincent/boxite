@@ -1,0 +1,15 @@
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box{
+    width: 200px;
+    height: 200px;
+    background-color: red;
+    border: 2px dashed black;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
